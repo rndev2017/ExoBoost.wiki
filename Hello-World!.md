@@ -4,6 +4,6 @@
 This chapter of this project has come to a conclusion. However, this is just the beginning.
 
 For more information on this project, visit 
-[this website](https://www.rndev2017.github.io/ExoBoostInfo).
+[this website](https://rndev2017.github.io/ExoBoostInfo/).
 
 Cheers! 
